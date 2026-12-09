@@ -1,0 +1,63 @@
+NPCs: {
+	PizzafaceSpawnAnimation1.DisplayName: Pizzaface
+	PizzafaceSpawnAnimation2.DisplayName: Pizzaface
+	DefeatedPizzaface.DisplayName: Defeated Pizzaface
+}
+
+Projectiles: {
+	Lap2Portal.DisplayName: Lap Portal
+	Lap2Flag.DisplayName: Lap Flag
+	LapFlag.DisplayName: Lap Flag
+	LapPortal.DisplayName: Lap Portal
+}
+
+Bestiary.Pizzaface: A menacingly giant floating pizza with a specialty in pizza pain. Will stop at nothing to catch whoever it decides to toy with.
+
+Items: {
+	Pizza: {
+	}
+}
+
+Configs: {
+	ClientConfig: {
+		Lap2Skip: {
+		}
+
+		Headers.PizzaPanic: Pizza Panic Header
+
+		PizzaSpeed: {
+			Label: Pizzaface Speed
+			Tooltip: Change the default speed of Pizzaface.
+		}
+
+		LapThemes: {
+		}
+
+		Pursuit: {
+		}
+	}
+
+	CharacterNames: {
+		Tooltip: ""
+
+		Peppino: {
+			Label: Peppino
+			Tooltip: ""
+		}
+
+		Noise: {
+			Label: Noise
+			Tooltip: ""
+		}
+
+		Pizzelle: {
+			Label: Pizzelle
+			Tooltip: ""
+		}
+
+		Off: {
+			Label: Off
+			Tooltip: ""
+		}
+	}
+}

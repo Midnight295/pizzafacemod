@@ -1,0 +1,29 @@
+ClientConfig: {
+	DisplayName: Client Config
+
+	Lap2Skip: {
+		Label: Lap 2 Skip
+		Tooltip: If true, skips the 2nd lap. Entering the lap portal will instantly start lap 3 and spawn Pizzaface.
+	}
+
+	Headers: {
+		PizzaPursuit: Pizza Pursuit
+		Music: Music
+	}
+
+	PizzaSpeed: {
+	}
+
+	LapThemes: {
+		Label: Lap Theme Style
+		Tooltip: Changes which Lap Themes play.
+	}
+
+	CharacterNames: {
+		Tooltip: ""
+		Peppino.Label: Peppino
+		Noise.Label: Noise
+		Off.Label: Off
+		Pizzelle.Label: Pizzelle
+	}
+}

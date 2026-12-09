@@ -1,4 +1,3 @@
-displayName = Pizza Pursuit
+displayName = Pizza Panic
 author = midnight
 version = 0.1
-modReferences = Luminance
